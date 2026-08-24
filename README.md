@@ -31,4 +31,3 @@ I'm also drawn to system design, data engineering and ML.
 
 ---
 
-<sub>Always happy to connect → [cynthiaabi.com](https://cynthiaabi.com)</sub>
